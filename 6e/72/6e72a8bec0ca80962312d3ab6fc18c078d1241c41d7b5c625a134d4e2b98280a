@@ -218,6 +218,7 @@
 
 - Match withheld files against one path index per desktop task draft or export. [#20127](https://github.com/morluto/rea/pull/20127) Thanks @Plastic-time.
 - Reuse line membership for large desktop text checks while preserving the first failing request and incomplete-view results. [#19888](https://github.com/morluto/rea/pull/19888). Thanks @ShuaixinHuang.
+- Check desktop draft guard attribute numbering once per sibling list instead of once per sibling attribute.
 
 - Cancel queued binary-session calls promptly while a session transition is still in progress. [#19748](https://github.com/morluto/rea/pull/19748). Thanks @ShuaixinHuang01.
 
@@ -294,6 +295,8 @@
 - Ignore non-string workflow timestamps before selecting recent CI runs. [#19595](https://github.com/morluto/rea/pull/19595). Thanks @ShuaixinHuang01.
 
 - Run pull-request title validation on Linux ARM64 to reduce time waiting for a runner.
+
+- Avoid a redundant hdiutil checksum command when setting up the caller-owned image in the macOS DMG recovery test.
 
 - Reject invalid workflow creation timestamps before reusing CI qualification and test timing results. [#19678](https://github.com/morluto/rea/pull/19678). Thanks @2SinceJuly.
 
@@ -700,6 +703,8 @@
 
 - Honor the selected CLI output stream for terminal presentation, including agent-only results and formatted errors.
 
+- Read embedded artifact inventory provenance only when a linked record is unavailable in the supplied sources.
+
 - Load artifact comparison commands only when requested, reducing inventory discovery startup work. [#17915](https://github.com/morluto/rea/pull/17915).
 
 - Reduce relationship encoding work when comparing artifact inventories, preserving producer facts and change ordering.
@@ -829,6 +834,8 @@
 
 - Preserve ELF library lookup order when a desktop application has a large RPATH list. [#19783](https://github.com/morluto/rea/pull/19783). Thanks @ShuaixinHuang.
 
+- Reuse the committed Evidence bundle for the first export after importing Unknown history.
+
 - Verify that desktop seed archive entries can be scanned before exporting a bundle with declared secrets. [#15242](https://github.com/morluto/rea/pull/15242). Thanks @Adolanium.
 
 - Count overlapping desktop checkpoint paths once and honor cancellation during file-only checkpoints. [#19814](https://github.com/morluto/rea/pull/19814). Thanks @ShuaixinHuang.
@@ -938,6 +945,8 @@
 - Update the pinned Node and Go setup actions used by CI while retaining verification and cache settings. [#16908](https://github.com/morluto/rea/pull/16908).
 
 - Skip automatic release proposals on pushes to forks. [#19313](https://github.com/morluto/rea/pull/19313). Thanks @Maxx444.
+
+- Reuse authenticated Unknown histories when importing an Evidence bundle into an empty session.
 
 - Report WOW64 modules using their mapped backing-file paths instead of redirected System32 aliases, preserving distinct module identities, directory classification under drive aliases, and explicit unknown paths. [#18622](https://github.com/morluto/rea/pull/18622). Thanks @Plastic-time.
 
